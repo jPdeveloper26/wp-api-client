@@ -4,6 +4,8 @@ A small, typed TypeScript client and command-line tool for the WordPress.org plu
 
 It looks up a plugin by slug or searches the plugin directory, and checks every response at runtime before the rest of the code trusts it.
 
+> **How this was built:** Juan Mojica wrote the first versions of the client (the types, type guards, `getPlugin()` and the generic `request<T>()`) while learning TypeScript. Claude (Anthropic's AI model) reviewed them, then wrote the cleanup, the search CLI, the tests and this README.
+
 ## Why I built it
 
 I've spent 13 years working on WordPress and WooCommerce sites, mostly in PHP. This is my first TypeScript project, and the start of a portfolio aimed at AI integration work. The same client will feed a WordPress MCP server later on.
@@ -61,7 +63,3 @@ npm run typecheck
 ## What's next
 
 - A WordPress / WooCommerce MCP server that reuses this client, so Claude can look up plugins, orders and site health.
-
----
-
-Built with AI assistance (Claude). I reviewed and tested the code and can walk through any part of it.
