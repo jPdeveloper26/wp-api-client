@@ -1,0 +1,20 @@
+{
+  "name": "wp-api-client",
+  "version": "1.0.0",
+  "description": "Typed TypeScript client and CLI for the WordPress.org plugins API",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts",
+    "plugin-info": "node src/plugin-info.ts",
+    "search": "node src/plugin-search.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
