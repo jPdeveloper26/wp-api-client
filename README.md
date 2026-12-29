@@ -1,5 +1,7 @@
 # wp-api-client
 
+[![Tests](https://github.com/jPdeveloper26/wp-api-client/actions/workflows/tests.yml/badge.svg)](https://github.com/jPdeveloper26/wp-api-client/actions/workflows/tests.yml)
+
 A small, typed TypeScript client and command-line tool for the WordPress.org plugins API.
 
 It looks up a plugin by slug or searches the plugin directory, and checks every response at runtime before the rest of the code trusts it.
